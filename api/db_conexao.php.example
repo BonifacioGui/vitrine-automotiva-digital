@@ -1,0 +1,9 @@
+<?php
+$servidor = "localhost";
+$usuario = "seu_usuario_aqui";
+$senha = "sua_senha_aqui";       
+$banco = "concessionaria_db"; 
+$porta = 3307;     
+
+// ... código de conexão ...
+?>

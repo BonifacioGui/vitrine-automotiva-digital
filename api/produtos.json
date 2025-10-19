@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "nomeProduto": "Tapete Fiat Mobi",
+        "descricao": "Tapete de borracha original para Fiat Mobi",
+        "status": "esgotado",
+        "foto": "images\/tapete-fiat-mobi.png"
+    },
+    {
+        "id": 2,
+        "nomeProduto": "Volante Esportivo Couro",
+        "descricao": "Volante universal com acabamento em couro",
+        "status": "ativo",
+        "foto": "images\/volante-couro.png"
+    },
+    {
+        "id": 3,
+        "nomeProduto": "Farol de Milha Fiat Toro",
+        "descricao": "Kit completo para Fiat Toro 2022",
+        "status": "ativo",
+        "foto": "images\/farol-de-milha-fiat-toro.png"
+    },
+    {
+        "id": 1749752219,
+        "nomeProduto": "teste",
+        "descricao": "teste",
+        "status": "ativo",
+        "foto": "images\/Captura de tela 2025-06-12 102443.png"
+    },
+    {
+        "id": 1749753876,
+        "nomeProduto": "testess",
+        "descricao": "tesets23",
+        "status": "ativo",
+        "foto": "images\/imagemDeExemplo.jpg"
+    },
+    {
+        "id": 1750101368,
+        "nomeProduto": "porta",
+        "descricao": "porta",
+        "status": "ativo",
+        "foto": ""
+    },
+    {
+        "id": 1750101598,
+        "nomeProduto": "aaaa",
+        "descricao": "aaaaa",
+        "status": "ativo",
+        "foto": ""
+    },
+    {
+        "id": 1750101727,
+        "nomeProduto": "asas",
+        "descricao": "asas",
+        "status": "ativo",
+        "foto": ""
+    },
+    {
+        "id": 1750102426,
+        "nomeProduto": "asas",
+        "descricao": "asas",
+        "status": "ativo",
+        "foto": ""
+    }
+]
